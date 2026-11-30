@@ -87,17 +87,6 @@
   .work .shot img{border-radius:10px 10px 0 0;width:100%;height:auto}
   .work .shot.scroll{height:360px;overflow-y:auto;padding:12px 12px 0}
   .work .shot.scroll img{border-radius:8px}
-  .work.wide{grid-column:1/-1}
-  .carousel-wrap{position:relative;padding:48px 0 32px}
-  .carousel{position:relative;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 calc(50% - 210px);scrollbar-width:none}
-  .carousel::-webkit-scrollbar{display:none}
-  .carousel img{flex:0 0 420px;width:420px;height:auto;border-radius:16px;scroll-snap-align:center}
-  .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.92);color:#1D1D1F;font-size:22px;line-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
-  .car-btn.prev{left:24px}.car-btn.next{right:24px}
-  .dots{display:flex;justify-content:center;gap:10px;margin-top:20px}
-  .dots button{width:8px;height:8px;border-radius:50%;border:none;padding:0;background:#D2D2D7;cursor:pointer}
-  .dots button.on{background:#1D1D1F}
-  @media (max-width:600px){.carousel{padding:0 11%}.carousel img{flex-basis:78%;width:78%}.car-btn{display:none}}
   .measure{margin-top:24px;padding:64px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:32px}
   .measure .tag{margin:0;font-size:14px;color:#B9B9BE}
   .measure h3{margin:6px 0 8px;font-size:clamp(24px,3.5vw,32px);font-weight:700;line-height:1.35}
@@ -165,7 +154,7 @@
     <div class="wrap" style="padding:0">
       <div class="flowbox">
         <p class="label">SNSからご成約までの流れ</p>
-        <svg class="cycle" viewBox="14 14 572 572" role="img" aria-label="知ってもらう、好きになってもらう、信頼してもらう、申し込んでもらう、の4つが矢印でつながり、円をえがいて循環する図。中央に、ここを自動化できます"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#86868B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><g font-family="Noto Sans JP, sans-serif"><path d="M403.0,128.6 A200,200 0 0 1 471.4,197.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M471.4,403.0 A200,200 0 0 1 403.0,471.4" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M197.0,471.4 A200,200 0 0 1 128.6,403.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M128.6,197.0 A200,200 0 0 1 197.0,128.6" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><circle cx="300.0" cy="100.0" r="82" fill="#F5F5F7"/><text x="300.0" y="76.0" font-size="15" fill="#6E6E73" text-anchor="middle">SNS</text><text x="300.0" y="106.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">知って</text><text x="300.0" y="134.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">もらう</text><circle cx="500.0" cy="300.0" r="82" fill="#F5F5F7"/><text x="500.0" y="276.0" font-size="15" fill="#6E6E73" text-anchor="middle">LINE</text><text x="500.0" y="306.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">好きに</text><text x="500.0" y="334.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">なってもらう</text><circle cx="300.0" cy="500.0" r="82" fill="#F5F5F7"/><text x="300.0" y="476.0" font-size="15" fill="#6E6E73" text-anchor="middle">特典・セミナー</text><text x="300.0" y="506.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">信頼して</text><text x="300.0" y="534.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">もらう</text><circle cx="100.0" cy="300.0" r="82" fill="#0071E3"/><text x="100.0" y="276.0" font-size="15" fill="#D6E8FC" text-anchor="middle">個別相談・申込</text><text x="100.0" y="306.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">申し込んで</text><text x="100.0" y="334.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">もらう</text><text x="300" y="293" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">ここを、</text><text x="300" y="323" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">自動化できます</text></g></svg>
+        <svg class="cycle" viewBox="14 14 572 572" role="img" aria-label="知ってもらう、好きになってもらう、信頼してもらう、申し込んでもらう、の4つが矢印でつながり、円をえがいて循環する図。中央に、この仕組みを自動化できます"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#86868B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><g font-family="Noto Sans JP, sans-serif"><path d="M403.0,128.6 A200,200 0 0 1 471.4,197.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M471.4,403.0 A200,200 0 0 1 403.0,471.4" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M197.0,471.4 A200,200 0 0 1 128.6,403.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M128.6,197.0 A200,200 0 0 1 197.0,128.6" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><circle cx="300.0" cy="100.0" r="82" fill="#F5F5F7"/><text x="300.0" y="76.0" font-size="15" fill="#6E6E73" text-anchor="middle">SNS</text><text x="300.0" y="106.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">知って</text><text x="300.0" y="134.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">もらう</text><circle cx="500.0" cy="300.0" r="82" fill="#F5F5F7"/><text x="500.0" y="276.0" font-size="15" fill="#6E6E73" text-anchor="middle">LINE</text><text x="500.0" y="306.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">好きに</text><text x="500.0" y="334.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">なってもらう</text><circle cx="300.0" cy="500.0" r="82" fill="#F5F5F7"/><text x="300.0" y="476.0" font-size="15" fill="#6E6E73" text-anchor="middle">特典・セミナー</text><text x="300.0" y="506.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">信頼して</text><text x="300.0" y="534.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">もらう</text><circle cx="100.0" cy="300.0" r="82" fill="#0071E3"/><text x="100.0" y="276.0" font-size="15" fill="#D6E8FC" text-anchor="middle">個別相談・申込</text><text x="100.0" y="306.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">申し込んで</text><text x="100.0" y="334.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">もらう</text><text x="300" y="293" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">この仕組みを、</text><text x="300" y="323" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">自動化できます</text></g></svg>
         <p class="note">つなぎ目ごとに、どこで人が止まっているかを数字で確かめ、手直ししていきます。</p>
         <p style="margin:20px 0 0;font-size:17px"><a href="funnel.html">ファネルについて詳しく見る ›</a></p>
       </div>
@@ -237,18 +226,6 @@
           </div>
           <div class="shot scroll"><img src="artmake-lp.jpg" alt="アートメイクサロンのLP（UTAGEで制作）" loading="lazy"></div>
         </article>
-        <article class="tile work wide">
-          <div class="carousel-wrap">
-            <div class="carousel" id="car">
-              <img src="insta-1.jpg" alt="投稿1枚目。ファネル、整っていますか？という問いかけと、認知・好意・信頼・購入の4段のファネル図" loading="lazy">
-              <img src="insta-2.jpg" alt="投稿2枚目。LINE登録から特典、ウェビナー、個別相談、ご成約までの導線を自動化する図" loading="lazy">
-              <img src="insta-3.jpg" alt="投稿3枚目。LP、配信、決済、会員サイト、顧客リストをUTAGEひとつにまとめる図" loading="lazy">
-            </div>
-            <button class="car-btn prev" type="button" aria-label="前の画像">‹</button>
-            <button class="car-btn next" type="button" aria-label="次の画像">›</button>
-            <div class="dots" id="dots"></div>
-          </div>
-        </article>
       </div>
     </div>
   </section>
@@ -287,20 +264,5 @@
 </main>
 
 <footer>© nao　ファネル・LINE導線の構築</footer>
-<script>
-(function(){
-  var car=document.getElementById('car');if(!car)return;
-  var imgs=car.querySelectorAll('img'),dots=document.getElementById('dots'),cur=0,timer;
-  imgs.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(k+1)+'枚目');b.onclick=function(){go(k);restart()};dots.appendChild(b)});
-  function go(k){cur=(k+imgs.length)%imgs.length;var im=imgs[cur];car.scrollTo({left:im.offsetLeft-(car.clientWidth-im.clientWidth)/2,behavior:'smooth'});mark()}
-  function mark(){dots.querySelectorAll('button').forEach(function(b,k){b.classList.toggle('on',k===cur)})}
-  car.addEventListener('scroll',function(){var c=car.scrollLeft+car.clientWidth/2,best=0,d=1e9;imgs.forEach(function(im,k){var x=Math.abs(im.offsetLeft+im.clientWidth/2-c);if(x<d){d=x;best=k}});cur=best;mark()});
-  function restart(){clearInterval(timer);timer=setInterval(function(){go(cur+1)},4000)}
-  document.querySelector('.car-btn.prev').onclick=function(){go(cur-1);restart()};
-  document.querySelector('.car-btn.next').onclick=function(){go(cur+1);restart()};
-  car.addEventListener('pointerdown',restart);
-  mark();restart();
-})();
-</script>
 </body>
 </html>

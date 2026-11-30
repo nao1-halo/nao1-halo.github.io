@@ -65,14 +65,14 @@
   .card{border:1px solid var(--line);border-radius:16px;padding:24px}
   .card p{margin:0;color:var(--sub);font-size:15px}
   /* scene */
-  .bubble{position:relative;background:#fff;border:2px solid var(--ink);border-radius:28px;padding:28px 32px;font-family:'Klee One',cursive;font-weight:600;font-size:17px;line-height:1.95}
-  .bubble::before,.bubble::after{content:"";position:absolute;top:50%;width:0;height:0;border-style:solid}
-  .bubble::before{right:-22px;margin-top:-12px;border-width:12px 0 12px 22px;border-color:transparent transparent transparent var(--ink)}
-  .bubble::after{right:-18px;margin-top:-10px;border-width:10px 0 10px 19px;border-color:transparent transparent transparent #fff}
-  @media (max-width:720px){.bubble::before,.bubble::after{top:auto;right:auto;left:50%;margin-top:0}
-    .bubble::before{bottom:-22px;margin-left:-12px;border-width:22px 12px 0 12px;border-color:var(--ink) transparent transparent transparent}
-    .bubble::after{bottom:-18px;margin-left:-10px;border-width:19px 10px 0 10px;border-color:#fff transparent transparent transparent}
-    .with-illust{gap:32px}}
+  .bubble{position:relative;background:#FDF3E1;border-radius:72px 64px 80px 60px / 64px 76px 60px 72px;padding:40px 48px;font-family:'Klee One',cursive;font-weight:600;font-size:17px;line-height:1.95;color:#4A3B2C;box-shadow:0 10px 30px rgba(230,181,102,.28)}
+  .bubble::before,.bubble::after{content:"";position:absolute;border-radius:50%;background:#FDF3E1;box-shadow:0 6px 14px rgba(230,181,102,.25)}
+  .bubble::before{width:26px;height:26px;right:-30px;top:44%}
+  .bubble::after{width:14px;height:14px;right:-50px;top:38%}
+  @media (max-width:720px){.bubble{padding:32px 28px;border-radius:48px 40px 52px 44px / 44px 52px 40px 48px}
+    .bubble::before{right:auto;top:auto;left:52%;bottom:-30px}
+    .bubble::after{right:auto;top:auto;left:58%;bottom:-50px}
+    .with-illust{gap:48px}}
   .scene{background:var(--soft);border-radius:16px;padding:28px}
   .scene ol{list-style:none;counter-reset:s}
   .scene li{counter-increment:s;padding:10px 0 10px 44px;position:relative}

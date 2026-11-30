@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ファネル、整っていますか？｜nao</title>
+<meta name="description" content="SNSで発信しているのに売上が安定しない事業者さまへ。LINE登録から個別相談・成約までの流れを、UTAGEで仕組みにして毎月自動で回します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#111;
+    --sub:#555;
+    --line:#d9d9d9;
+    --soft:#f6f6f6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#fff;color:var(--ink);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans",sans-serif;line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  header.site .logo{font-weight:700;letter-spacing:.08em;text-decoration:none}
+  header.site nav a{font-size:14px;text-decoration:none;margin-left:20px;color:var(--sub)}
+  section{padding:88px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:none}
+  .label{font-size:12px;letter-spacing:.2em;color:var(--sub);margin-bottom:16px;display:block}
+  h1{font-size:clamp(32px,6vw,52px);line-height:1.4;font-weight:700;letter-spacing:.02em}
+  h2{font-size:clamp(24px,4vw,32px);line-height:1.5;font-weight:700;margin-bottom:28px}
+  h3{font-size:18px;font-weight:700;margin-bottom:6px}
+  p{margin-bottom:16px}
+  .lead{font-size:18px;color:var(--sub);margin-top:24px}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:16px 32px;border-radius:999px;font-weight:700;font-size:15px}
+  .btn:hover{opacity:.85}
+  .btn-note{display:block;font-size:13px;color:var(--sub);margin-top:12px}
+  .hero{padding:112px 0 96px}
+  .hero .actions{margin-top:40px}
+  .with-illust{display:grid;grid-template-columns:1fr 200px;gap:24px;align-items:center}
+  .illust{width:100%;height:auto;display:block}
+  @media (max-width:720px){.with-illust{grid-template-columns:1fr}.illust{max-width:180px;margin:0 auto}}
+  .photo{display:block;width:100%;max-width:534px;height:auto;margin:8px auto 8px;border-radius:16px}
+  /* checklist */
+  .check{list-style:none;border-top:1px solid var(--line)}
+  .check li{padding:18px 0 18px 40px;border-bottom:1px solid var(--line);position:relative}
+  .check li::before{content:"";position:absolute;left:4px;top:24px;width:18px;height:18px;border:2px solid var(--ink);border-radius:5px}
+  .after-check{margin-top:28px}
+  .check.plain li{padding-left:8px}
+  .check.plain li::before{display:none}
+  /* figure */
+  figure{margin:40px 0}
+  figure svg{width:100%;height:auto;display:block}
+  figcaption{font-size:13px;color:var(--sub);text-align:center;margin-top:12px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px}
+  .card{border:1px solid var(--line);border-radius:16px;padding:24px}
+  .card p{margin:0;color:var(--sub);font-size:15px}
+  /* scene */
+  .scene{background:var(--soft);border-radius:16px;padding:28px}
+  .scene ol{list-style:none;counter-reset:s}
+  .scene li{counter-increment:s;padding:10px 0 10px 44px;position:relative}
+  .scene li::before{content:counter(s);position:absolute;left:0;top:10px;width:28px;height:28px;border:1.5px solid var(--ink);border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .scene .time{font-weight:700;margin-right:8px}
+  /* table */
+  .table-wrap{overflow-x:auto;margin-top:8px}
+  table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+  th,td{border-bottom:1px solid var(--line);padding:16px 12px;text-align:left;vertical-align:top}
+  thead th{font-size:13px;color:var(--sub);font-weight:500}
+  tbody th{font-weight:700;width:26%}
+  td.em{font-weight:700}
+  .note{font-size:12px;color:var(--sub);margin-top:12px}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .steps .card h3 span{display:block;font-size:12px;letter-spacing:.2em;color:var(--sub);font-weight:500;margin-bottom:4px}
+  .link{display:inline-block;margin-top:28px;font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+  .contact{text-align:center}
+  footer{padding:32px 0;text-align:center;font-size:12px;color:var(--sub);border-top:1px solid var(--line)}
+  @media (max-width:720px){
+    section{padding:64px 0}
+    .hero{padding:80px 0 64px}
+    .two,.steps{grid-template-columns:1fr}
+    header.site nav a:not(:last-child){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="https://nao1-halo.github.io/">nao</a>
+    <nav>
+      <a href="https://nao1-halo.github.io/#flow">できること</a>
+      <a href="https://nao1-halo.github.io/#works">制作サンプル</a>
+      <a href="#contact">相談する</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ① 問いかけ -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="label">FUNNEL CHECK</span>
+      <h1>ファネル、<br>整っていますか？</h1>
+      <p class="lead">フォロワーはそれなりにいる。なのに、新しい商品を出しても、思ったほど申し込みが来ない。<br>そんなとき、商品がいけなかったのかなと考えてしまいがちです。<br>でも本当の理由は、商品ではなく、買うまでの道すじ（ファネル）がないことかもしれません。</p>
+      <div class="actions">
+        <a class="btn" href="#contact">無料の戦略会議に参加する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ② Before -->
+  <section>
+    <div class="wrap">
+      <span class="label">CHECK</span>
+      <h2>こんな状態になっていませんか？</h2>
+      <ul class="check">
+        <li>投稿にいいねはつくのに、問い合わせはたまにしか来ない</li>
+        <li>LINEの友だちは増えたのに、商品はなかなか売れない</li>
+        <li>LINEのアカウントは作ったけれど、何を送るか決まらず止まっている</li>
+        <li>動画や投稿を増やすことに、時間も予算も使っている</li>
+        <li>申し込みのたびに、日程の調整や入金の確認を手作業でしている</li>
+        <li>寝る前も休みの日も、DMの返信に追われている</li>
+      </ul>
+      <p class="after-check">ひとつでも当てはまったら、投稿を増やすより先に、投稿のあとの道すじを見直してみませんか。</p>
+      <div class="with-illust" style="margin-top:28px">
+        <div class="scene">
+        <p style="margin:0">道すじがないまま投稿で売り込みを続けると、少し困ったことも起こります。興味はあるけれど今すぐ買うつもりはない人が、少しずつ離れていってしまうのです。反応してくれる人が減ると、アカウント全体の反応も下がり、リールや投稿が届く範囲まで狭くなることがあります。</p>
+      </div>
+        <svg class="illust" viewBox="0 0 240 260" role="img" aria-label="ほおに手をあてて困っている女性のイラスト">
+          <g fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M84,66 C84,40 136,40 136,66 C136,90 124,106 110,114 C96,106 84,90 84,66 Z"/>
+            <path d="M80,76 C70,34 96,20 112,20 C132,20 152,34 142,78 C140,92 134,98 126,96"/>
+            <path d="M80,76 C78,90 84,98 94,96"/>
+            <path d="M86,58 C96,40 120,36 138,56"/>
+            <path d="M104,112 V128 M116,112 V128"/>
+            <path d="M36,260 C38,192 60,152 96,136 Q110,130 124,136 C160,152 182,192 184,260"/>
+            <path d="M96,136 Q110,152 124,136"/>
+            <path d="M46,260 C48,206 58,152 76,114 L96,118 C82,158 72,208 70,260" fill="#fff"/>
+            <ellipse cx="86" cy="104" rx="10" ry="13" fill="#fff"/>
+            <path d="M150,46 Q156,56 150,60 Q144,56 150,46 Z"/>
+            <path d="M168,46 a14,14 0 0 1 10,-22 a16,16 0 0 1 28,-4 a14,14 0 0 1 20,14 a12,12 0 0 1 -6,22 a14,14 0 0 1 -24,6 a14,14 0 0 1 -28,-16 Z"/>
+            <path d="M180,38 c8,-12 24,-8 20,2 c-4,10 -20,8 -14,-2 c6,-10 26,-6 22,6 c-3,8 -16,10 -18,2"/>
+            <circle cx="160" cy="70" r="4"/><circle cx="150" cy="82" r="2.5"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ 原因 -->
+  <section>
+    <div class="wrap">
+      <span class="label">WHY</span>
+      <h2>SNSは、仲よくなる場所。<br>申し込みを受ける場所は、別に用意します。</h2>
+      <p>SNSは、あなたのことを知って、好きになってもらうのにぴったりの場所です。ただ、好きになってくれた人がもっと知りたいと思ったとき、その気持ちを受け止める場所がないと、関心はそこで止まってしまいます。</p>
+
+      <figure>
+        <svg viewBox="0 0 880 452" role="img" aria-label="丸みのあるファネルの図。知ってもらう、好きになってもらう、信頼してもらう、申し込んでもらう、の4段。上の2段はSNS、下の2段はLINEとメールの役割。">
+          <g fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M42.0,33.5 Q30.0,6.0 60.0,6.0 L500.0,6.0 Q530.0,6.0 518.0,33.5 L498.4,78.5 Q486.4,106.0 456.4,106.0 L103.6,106.0 Q73.6,106.0 61.6,78.5 Z"/>
+            <path d="M90.8,145.5 Q78.8,118.0 108.8,118.0 L451.2,118.0 Q481.2,118.0 469.2,145.5 L449.6,190.5 Q437.6,218.0 407.6,218.0 L152.4,218.0 Q122.4,218.0 110.4,190.5 Z"/>
+            <path d="M139.6,257.5 Q127.6,230.0 157.6,230.0 L402.4,230.0 Q432.4,230.0 420.4,257.5 L400.8,302.5 Q388.8,330.0 358.8,330.0 L201.2,330.0 Q171.2,330.0 159.2,302.5 Z"/>
+            <path d="M188.4,369.5 Q176.4,342.0 206.4,342.0 L353.6,342.0 Q383.6,342.0 371.6,369.5 L352.0,414.5 Q340.0,442.0 310.0,442.0 L250.0,442.0 Q220.0,442.0 208.0,414.5 Z"/>
+          </g>
+          <g font-family="Noto Sans JP, sans-serif" font-size="20" font-weight="700" fill="#111" text-anchor="middle">
+            <text x="280" y="63">知ってもらう</text>
+            <text x="280" y="175">好きになってもらう</text>
+            <text x="280" y="287">信頼してもらう</text>
+            <text x="280" y="386" font-size="17">申し込んで</text>
+            <text x="280" y="410" font-size="17">もらう</text>
+          </g>
+          <g fill="none" stroke="#111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M560,14 Q580,14 580,34 V190 Q580,210 560,210"/>
+            <path d="M560,238 Q580,238 580,258 V414 Q580,434 560,434"/>
+          </g>
+          <g font-family="Noto Sans JP, sans-serif" fill="#111">
+            <text x="600" y="96" font-size="15" fill="#555">SNSの役割</text>
+            <text x="600" y="128" font-size="20" font-weight="700">ファンをつくる</text>
+            <text x="600" y="306" font-size="15" fill="#555">LINE・メールの役割</text>
+            <text x="600" y="338" font-size="20" font-weight="700">くわしいお話と</text>
+            <text x="600" y="366" font-size="20" font-weight="700">1対1のやりとりで、</text>
+            <text x="600" y="394" font-size="20" font-weight="700">欲しい気持ちを育てる</text>
+          </g>
+        </svg>
+        <figcaption>下に進むほど人数は少なくなり、そのぶん気持ちは深まっていきます</figcaption>
+      </figure>
+
+      <div class="two">
+        <div class="card">
+          <h3>受け止める場所がない</h3>
+          <p>好きになってくれた人が次に進めず、そのまま離れていってしまいます。</p>
+        </div>
+        <div class="card">
+          <h3>ひとつひとつ手作業になっている</h3>
+          <p>案内や日程の調整をすべて手でやっていると、忙しい月ほど返事が遅れ、せっかくの申し込みを逃してしまいます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 順番（バケツ） -->
+  <section>
+    <div class="wrap">
+      <span class="label">ORDER</span>
+      <h2>穴のあいたバケツには、<br>いくら水を注いでもたまりません。</h2>
+      <p>YouTubeの投稿を続けていたら、フォロワーが毎月順調に増えてきた。だから今は道すじづくりより、動画づくりにお金と時間をかけて、投稿の数を増やしたい。そう考える方は少なくありません。</p>
+      <p>でも、それは順番が逆かもしれません。どんなに魅力的なコンテンツで人を集めても、そのあとどこへ進めばいいかがわからなければ、お客さまはこぼれ落ちていきます。先に穴をふさいでから水を注ぐほうが、同じ投稿の数でも、手もとに残ってくれる人はぐっと増えます。</p>
+
+      <figure>
+        <svg viewBox="0 0 880 370" role="img" aria-label="左は穴のあいたバケツで、注いだ水がこぼれている。右は穴をふさいだバケツで、水がたまっている。">
+          <g font-family="Noto Sans JP, sans-serif" text-anchor="middle" fill="#555" font-size="15">
+            <text x="220" y="18">動画・投稿</text>
+            <text x="660" y="18">動画・投稿</text>
+          </g>
+          <g fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M210,30 Q219,44 210,50 Q201,44 210,30 Z"/><path d="M232,38 Q239.2,49.2 232,54.0 Q224.8,49.2 232,38.0 Z"/><path d="M650,30 Q659,44 650,50 Q641,44 650,30 Z"/><path d="M672,38 Q679.2,49.2 672,54.0 Q664.8,49.2 672,38.0 Z"/>
+          </g>
+          <path d="M590,190 Q625,176 660,190 T730,190 L716,282 Q712,300 694,300 H626 Q608,300 604,282 Z" fill="#eeeeee"/>
+          <g fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M128,110 Q124,100 136,100 H304 Q316,100 312,110 L290,282 Q286,300 268,300 H172 Q154,300 150,282 Z"/><path d="M138,104 Q140,64 220,62 Q300,64 302,104"/><path d="M568,110 Q564,100 576,100 H744 Q756,100 752,110 L730,282 Q726,300 708,300 H612 Q594,300 590,282 Z"/><path d="M578,104 Q580,64 660,62 Q740,64 742,104"/>
+            <path d="M590,190 Q625,176 660,190 T730,190"/>
+          </g>
+          <g fill="#fff" stroke="#111" stroke-width="2">
+            <circle cx="170" cy="200" r="8"/><circle cx="268" cy="176" r="8"/><circle cx="222" cy="262" r="8"/>
+          </g>
+          <g fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M146,214 Q153.2,225.2 146,230.0 Q138.8,225.2 146,214 Z"/><path d="M128,248 Q134.3,257.8 128,262.0 Q121.7,257.8 128,248 Z"/><path d="M292,190 Q299.2,201.2 292,206.0 Q284.8,201.2 292,190 Z"/><path d="M310,224 Q316.3,233.8 310,238.0 Q303.7,233.8 310,224 Z"/><path d="M222,280 Q229.2,291.2 222,296.0 Q214.8,291.2 222,280 Z"/>
+          </g>
+          <g font-family="Noto Sans JP, sans-serif" text-anchor="middle" fill="#111">
+            <text x="660" y="250" font-size="15">LINEの道すじ</text>
+            <text x="220" y="352" font-size="17" font-weight="700">道すじがないと、こぼれていく</text>
+            <text x="660" y="352" font-size="17" font-weight="700">道すじがあると、たまっていく</text>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ④ After -->
+  <section>
+    <div class="wrap">
+      <span class="label">AFTER</span>
+      <h2>道すじを仕組みにすると、<br>毎月、自動で回りはじめます。</h2>
+      <img class="photo" src="data:image/jpeg;base64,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" alt="明かりのともった大きな電球の形をした入口の前に立つ人のイラスト">
+
+      <figure>
+        <svg viewBox="0 0 880 230" role="img" aria-label="LINE登録から、特典のプレゼント、録画セミナー、個別相談を経て、ご成約までの流れ図">
+          <g font-family="Noto Sans JP, sans-serif" text-anchor="middle" fill="#111">
+            <text x="440" y="22" font-size="15" fill="#555">この間を整える</text>
+          </g>
+          <g fill="none" stroke="#111" stroke-width="1.5">
+            <path d="M170,16 H360 M520,16 H710"/>
+            <path d="M170,10 L164,16 L170,22 M710,10 L716,16 L710,22"/>
+          </g>
+          <g fill="none" stroke="#111" stroke-width="2.5">
+            <rect x="10" y="50" width="130" height="120" rx="24"/>
+            <rect x="740" y="50" width="130" height="120" rx="24"/>
+            <path d="M140,110 H740"/>
+            <path d="M265,110 V140 M440,110 V140 M615,110 V140"/>
+          </g>
+          <g fill="#111">
+            <circle cx="265" cy="110" r="6"/><circle cx="440" cy="110" r="6"/><circle cx="615" cy="110" r="6"/>
+          </g>
+          <g transform="translate(53,62) scale(0.11)" fill="none" stroke="#111" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M90,40 H310 A60,60 0 0 1 370,100 V210 A60,60 0 0 1 310,270 H170 L100,325 L112,270 H90 A60,60 0 0 1 30,210 V100 A60,60 0 0 1 90,40 Z"/>
+            <g fill="#111" stroke="none"><circle cx="130" cy="155" r="20"/><circle cx="200" cy="155" r="20"/><circle cx="270" cy="155" r="20"/></g>
+          </g>
+          <g font-family="Noto Sans JP, sans-serif" text-anchor="middle" fill="#111" font-weight="700">
+            <text x="75" y="126" font-size="18">LINE</text>
+            <text x="75" y="152" font-size="18">登録</text>
+            <text x="805" y="118" font-size="20">ご成約</text>
+            <text x="265" y="172" font-size="18">特典の</text>
+            <text x="265" y="198" font-size="18">プレゼント</text>
+            <text x="440" y="172" font-size="18">録画セミナー</text>
+            <text x="440" y="198" font-size="14" font-weight="500" fill="#555">（自動で配信）</text>
+            <text x="615" y="172" font-size="18">個別相談</text>
+          </g>
+        </svg>
+        <figcaption>これは一例です。商品とお客さまに合わせて、道すじを一緒に考えます</figcaption>
+      </figure>
+
+      <div class="scene">
+        <ol>
+          <li><span class="time">夜11時</span>投稿を見た人がLINEに登録。すぐに特典が届きます</li>
+          <li><span class="time">翌日</span>録画セミナーの案内が自動で届き、通勤の電車で見てもらえます</li>
+          <li><span class="time">3日後</span>セミナーを見た人が、自分で個別相談の日時を選んで予約します</li>
+          <li><span class="time">朝</span>目が覚めると、予約のお知らせが1件届いています</li>
+        </ol>
+      </div>
+      <p style="margin-top:24px">これまで手でやっていた案内や日程の調整、入金の確認は、仕組みが代わりに引き受けます。空いた時間は、商品づくりや、目の前のお客さまのために使ってください。</p>
+    </div>
+  </section>
+
+  <!-- ⑤ 道具 -->
+  <section>
+    <div class="wrap">
+      <span class="label">TOOL</span>
+      <h2>道具は、<br>今の段階に合わせて選びます。</h2>
+      <p>はじめから、すべての機能がそろったツールが必要とは限りません。今どんな段階にいるかで、ちょうどいい道具は変わります。</p>
+
+      <div class="two" style="margin-top:28px">
+        <div class="card">
+          <span class="label" style="margin-bottom:8px">STEP 1</span>
+          <h3>サービスをもっと知ってもらい、何度も利用してほしい段階</h3>
+          <p style="font-weight:700;color:#111;margin:8px 0">Lステップ・エルメ</p>
+          <p>LINEを中心に、ファンを育てていきたい方に。登録した人へのステップ配信や、相手に合わせたメッセージの出し分けが、LINEの中でできます。</p>
+        </div>
+        <div class="card">
+          <span class="label" style="margin-bottom:8px">STEP 2</span>
+          <h3>申し込みから決済、受講まで、まるごと自動にしたい段階</h3>
+          <p style="font-weight:700;color:#111;margin:8px 0">UTAGE</p>
+          <p>講座やセミナーを販売したい方に。LINE・メールの配信、申込ページ、決済、会員サイト、お客さまの名簿が、ひとつにまとまります。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:56px">UTAGEなら、必要な道具がひとつにまとまります</h3>
+      <figure>
+        <svg viewBox="0 0 880 330" role="img" aria-label="LINE・メール配信、LP、決済、会員サイト、顧客リストの5つがUTAGEにまとまる図">
+          <g fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <!-- chat+mail -->
+            <path d="M38,20 H98 A16,16 0 0 1 114,36 V64 A16,16 0 0 1 98,80 H64 L48,94 L51,80 H38 A16,16 0 0 1 22,64 V36 A16,16 0 0 1 38,20 Z"/>
+            <rect x="96" y="54" width="58" height="40" rx="6"/><path d="M99,58 L125,76 L151,58"/>
+            <!-- LP -->
+            <rect x="230" y="20" width="96" height="74" rx="8"/><path d="M230,38 H326 M248,56 H308 M248,72 H290"/>
+            <!-- pay -->
+            <rect x="408" y="20" width="64" height="74" rx="10"/><rect x="420" y="40" width="40" height="22" rx="4"/><path d="M426,76 H454"/>
+            <!-- member -->
+            <rect x="554" y="20" width="96" height="74" rx="8"/><path d="M554,38 H650"/><rect x="568" y="48" width="30" height="34" rx="3"/><rect x="606" y="48" width="30" height="34" rx="3"/>
+            <!-- list -->
+            <circle cx="758" cy="40" r="13"/><path d="M736,90 A22,22 0 0 1 780,90"/>
+            <circle cx="790" cy="46" r="10"/><path d="M780,72 A18,18 0 0 1 812,90"/>
+            <!-- arrows -->
+            <path d="M110,150 L330,232 M278,150 L380,226 M440,150 V222 M602,150 L500,226 M770,150 L550,232"/>
+            <!-- hub -->
+            <rect x="340" y="236" width="200" height="80" rx="20"/>
+          </g>
+          <g fill="#111">
+            <path d="M330,232 l-13,1 l6,-11 z"/><path d="M380,226 l-12,-3 l9,-8 z"/><path d="M440,222 l-6,-11 h12 z"/><path d="M500,226 l3,-12 l9,8 z"/><path d="M550,232 l7,-10 l6,11 z"/>
+          </g>
+          <g font-family="Noto Sans JP, sans-serif" text-anchor="middle" fill="#111" font-weight="700" font-size="15">
+            <text x="88" y="128">LINE・メール配信</text>
+            <text x="278" y="128">申込ページ（LP）</text>
+            <text x="440" y="128">決済</text>
+            <text x="602" y="128">会員サイト</text>
+            <text x="770" y="128">お客さまの名簿</text>
+            <text x="440" y="285" font-size="26">UTAGE</text>
+          </g>
+        </svg>
+      </figure>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th></th><th>ツールを別々にそろえる</th><th>UTAGEにまとめる</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>使う道具</th><td>LINE・メール配信、申込ページ、決済、会員サイト、お客さまの名簿を、それぞれ別に契約してつなぎ合わせる</td><td class="em">ひとつにまとまっている</td></tr>
+            <tr><th>毎月の費用</th><td>契約したサービスの数だけかかる</td><td class="em">月21,670円（税込）</td></tr>
+            <tr><th>申込ページ（LP）づくり</th><td>外注すると、1ページ10万円ほどが目安</td><td class="em">ひな形があるので、費用をおさえて用意できる</td></tr>
+            <tr><th>動かし方</th><td>ツールの間を手作業でつなぐ</td><td class="em">一度つくれば、毎月自動で回る</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">UTAGEの料金は2026年11月時点のものです。LPの外注費は一般的な目安で、内容によって変わります。</p>
+    </div>
+  </section>
+
+  <!-- 設計図 -->
+  <section>
+    <div class="wrap">
+      <span class="label">BLUEPRINT</span>
+      <h2>ツールを入れただけでは、<br>道すじは動きません。</h2>
+      <p>Lステップやエルメには、ステップ配信、セグメント配信、タグ、スコアリングなど、便利な機能がたくさんあります。でも、それをどう使うかは、最初に設計図があるかどうかで大きく変わります。</p>
+      <p>とりあえず構築だけしてみた。ツールが苦手なので、アカウントだけ外注で作ってもらった。そんなアカウントは、せっかくの機能が使われないまま眠っていることがあります。実は、とてももったいない状態です。</p>
+      <h3 style="margin-top:32px;margin-bottom:12px">設計図で決めること</h3>
+      <ul class="check plain">
+        <li><b>ステップ配信</b>　登録した人に、何日目に何を届けるか</li>
+        <li><b>セグメント配信</b>　どんな人に、どのメッセージを送るか</li>
+        <li><b>タグ</b>　相手の興味や行動を、どう記録しておくか</li>
+        <li><b>スコアリング</b>　申し込みに近づいている人を、どう見分けるか</li>
+      </ul>
+      <p style="margin-top:28px">つくったあとも、アフターフォローを続けます。迷ったときは、いつでも丁寧にお答えします。最後は、ご自身で回していけるようになるまでお手伝いします。</p>
+    </div>
+  </section>
+
+  <!-- ⑥ できること -->
+  <section>
+    <div class="wrap">
+      <span class="label">SERVICE</span>
+      <h2>考えるところから、つくって直すところまで、<br>まるごとお任せください。</h2>
+      <div class="steps">
+        <div class="card">
+          <h3><span>01</span>道すじを考える</h3>
+          <p>商品とお客さまに合わせて、どこで何をお渡しするか、設計図をつくります。</p>
+        </div>
+        <div class="card">
+          <h3><span>02</span>つくる</h3>
+          <p>UTAGE、Lステップ、エルメの中から、今の段階に合ったツールで組み立てます。</p>
+        </div>
+        <div class="card">
+          <h3><span>03</span>直す</h3>
+          <p>登録や申し込みの数を見ながら、止まっている場所を見つけて直します。</p>
+        </div>
+      </div>
+      <a class="link" href="https://nao1-halo.github.io/#works">制作サンプル（個別相談につなぐ道すじ）を見る ›</a>
+    </div>
+  </section>
+
+  <!-- ⑦ 相談 -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <span class="label">CONTACT</span>
+      <h2>今の道すじのどこで止まっているか、<br>一緒に見てみませんか？</h2>
+      <p>いまお使いのSNSやLINEの様子をお聞きして、どこを整えるとよいかをお伝えします。</p>
+      <a class="btn" href="https://nao1-halo.github.io/#contact">無料の戦略会議に参加する</a>
+      <span class="btn-note">参加の窓口を選ぶページに進みます。ボタンを押しただけでは、申し込みにはなりません。</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>© nao</footer>
+</body>
+</html>

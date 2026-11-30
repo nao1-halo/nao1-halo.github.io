@@ -10,17 +10,17 @@
   <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>nao｜集客導線・計測・デザイン</title>
-<meta name="description" content="サロン・個人教室・オンライン講師の集客を、広告の入稿、GTM・GA4での計測、LINE・Lステップ・エルメ・UTAGEの構築、デザインまでひとつの流れで。どこでお客様が離れているかを数字で示し、次の一手をご提案します。">
+<title>nao｜ファネル・LINE導線の構築</title>
+<meta name="description" content="サロン・個人教室・オンライン講師の方へ。ファネルの設計図づくりから、LINE・Lステップ・エルメ・UTAGEの構築、デザインまで。LINE登録からご成約までの道すじを整えます。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#1F1F21;--sub:#3A3A3D;--muted:#6E6E73;--tile:#F5F5F7;--line:#ECECEE;--blue:#1A5FB4;--blue-dark:#124A8F;--dark:#1F1F21;--dark2:#2C2C2F}
+  :root{--ink:#1D1D1F;--sub:#1D1D1F;--muted:#6E6E73;--tile:#F5F5F7;--line:#D2D2D7;--blue:#0071E3;--blue-dark:#0077ED;--link:#0066CC;--dark:#000000;--dark2:#1D1D1F}
   *{box-sizing:border-box}
   body{margin:0;font-family:'Noto Sans JP',sans-serif;color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
-  a{color:var(--blue);text-decoration:none}
-  a:hover{color:var(--blue-dark)}
+  a{color:var(--link);text-decoration:none}
+  a:hover{text-decoration:underline}
   img{max-width:100%;display:block}
   .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
   .narrow{max-width:1040px;margin:0 auto;padding:0 32px}
@@ -54,7 +54,8 @@
   .step small{display:block;font-size:13px;color:var(--muted)}
   .step b{display:block;margin-top:6px;font-size:22px}
   .step.dark{background:var(--dark);color:#fff}
-  .step.dark small{color:#B9B9BE}
+  .step.dark small{color:#A1A1A6}
+  .cycle{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
   .flowbox .note{margin:40px auto 0;font-size:17px;max-width:32em}
 
   .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:24px}
@@ -62,11 +63,20 @@
   .svc .kicker{margin:0;font-size:15px;font-weight:500;color:var(--muted)}
   .svc h2{margin:8px 0 12px;font-size:clamp(28px,4vw,36px);font-weight:900;line-height:1.3}
   .svc p.body{margin:0 auto;font-size:16px;color:var(--sub);max-width:24em}
-  .svc.dark .kicker{color:#B9B9BE}
-  .svc.dark p.body{color:#D9D9DE}
+  .svc.dark .kicker{color:#A1A1A6}
+  .svc.dark p.body{color:#F5F5F7}
 
+  .svc.wide1{grid-column:1/-1;background:#14284B}
+  .svc.wide1 p.body{color:#DCE4F2}
+  .svc.wide1 p.body{max-width:30em}
+  .svc.wide2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;text-align:left;padding:56px}
+  .svc.wide2 p.body{margin:0;max-width:none}
+  .lead2{margin:24px 0 0;font-size:clamp(22px,3vw,28px);font-weight:900;line-height:1.4}
+  .bp-shot{background:#fff;border-radius:18px;padding:12px;height:440px;overflow-y:auto}
+  .bp-shot img{width:100%;height:auto;border-radius:10px}
+  @media (max-width:800px){.svc.wide2{grid-template-columns:1fr;padding:48px 24px;text-align:center}}
   .works{padding:96px 24px 24px}
-  .sec-title{margin:0 0 8px;text-align:center;font-size:clamp(34px,5vw,48px);font-weight:900}
+  .sec-title{margin:0 0 40px;text-align:center;font-size:clamp(34px,5vw,48px);font-weight:900}
   .sec-sub{margin:0 0 48px;text-align:center;font-size:15px;color:var(--muted)}
   .work{overflow:hidden;text-align:center;display:flex;flex-direction:column}
   .work .txt{padding:48px 40px 28px}
@@ -77,6 +87,17 @@
   .work .shot img{border-radius:10px 10px 0 0;width:100%;height:auto}
   .work .shot.scroll{height:360px;overflow-y:auto;padding:12px 12px 0}
   .work .shot.scroll img{border-radius:8px}
+  .work.wide{grid-column:1/-1}
+  .carousel-wrap{position:relative;padding:48px 0 32px}
+  .carousel{position:relative;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 calc(50% - 210px);scrollbar-width:none}
+  .carousel::-webkit-scrollbar{display:none}
+  .carousel img{flex:0 0 420px;width:420px;height:auto;border-radius:16px;scroll-snap-align:center}
+  .car-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.92);color:#1D1D1F;font-size:22px;line-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+  .car-btn.prev{left:24px}.car-btn.next{right:24px}
+  .dots{display:flex;justify-content:center;gap:10px;margin-top:20px}
+  .dots button{width:8px;height:8px;border-radius:50%;border:none;padding:0;background:#D2D2D7;cursor:pointer}
+  .dots button.on{background:#1D1D1F}
+  @media (max-width:600px){.carousel{padding:0 11%}.carousel img{flex-basis:78%;width:78%}.car-btn{display:none}}
   .measure{margin-top:24px;padding:64px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:32px}
   .measure .tag{margin:0;font-size:14px;color:#B9B9BE}
   .measure h3{margin:6px 0 8px;font-size:clamp(24px,3.5vw,32px);font-weight:700;line-height:1.35}
@@ -99,8 +120,10 @@
   footer{max-width:1040px;margin:0 auto;padding:24px 32px 40px;font-size:12px;color:var(--muted)}
 
   @media (max-width:600px){
+    .cta h2{font-size:28px}
     .hero{padding:72px 24px 56px}
-    .flowbox,.svc,.measure,.cta{padding-left:24px;padding-right:24px}
+    .flowbox{padding-left:8px;padding-right:8px}
+    .svc,.measure,.cta{padding-left:24px;padding-right:24px}
     .work .txt{padding:40px 24px 24px}
     .work .shot{margin:auto 24px 0}
     .nav{padding:12px 20px}
@@ -121,7 +144,7 @@
       <a href="#flow">できること</a>
       <a href="#works">制作サンプル</a>
       <a href="#reason">強み</a>
-      <a href="#contact">相談する</a>
+      <a href="#contact">戦略会議</a>
       <a href="en/" lang="en">English</a>
     </nav>
   </div>
@@ -130,26 +153,22 @@
 <main>
   <section class="hero">
     <p class="eyebrow"><span class="nb">サロン・個人教室・</span><span class="nb">オンライン講師の集客</span></p>
-    <h1><span class="nb">広告から、</span><span class="nb">予約まで。</span></h1>
-    <p class="lead"><span class="nb">ひとつの流れで、</span><span class="nb">数字で見える。</span></p>
-    <p class="desc">広告の入稿、GTM・GA4での計測、LINE・Lステップ・エルメ・UTAGEの構築、デザインまで。どこでお客様が離れているかを数字で示し、次の一手をご提案します。</p>
+    <h1><span class="nb">LINE登録から、</span><span class="nb">ご成約まで。</span></h1>
+    <p class="lead"><span class="nb">お客さまが迷わない道すじを、</span><span class="nb">仕組みに。</span></p>
+    <p class="desc">ファネルの設計図づくりから、LINE・Lステップ・エルメ・UTAGEの構築、デザインまで。LINEに登録した方が、申し込みまで自然に進める流れを整えます。</p>
     <div class="actions">
-      <a class="btn" href="#contact">無料で相談する</a>
+      <a class="btn" href="#contact">無料の戦略会議に参加する</a>
       <a class="link" href="#works">制作サンプルを見る ›</a>
     </div>
   </section>
 
   <section class="section-gap">
     <div class="wrap" style="padding:0">
-      <div class="tile flowbox">
-        <p class="label">広告から予約までの流れ</p>
-        <div class="steps">
-          <div class="step"><small>広告</small><b>見つけてもらう</b></div>
-          <div class="step"><small>サイト</small><b>知ってもらう</b></div>
-          <div class="step"><small>LINE</small><b>つながる</b></div>
-          <div class="step dark"><small>予約・申込</small><b>選んでもらう</b></div>
-        </div>
-        <p class="note">それぞれのつなぎ目に計測のタグを置き、どこで人が減っているかを一目で分かるようにします。</p>
+      <div class="flowbox">
+        <p class="label">SNSからご成約までの流れ</p>
+        <svg class="cycle" viewBox="14 14 572 572" role="img" aria-label="知ってもらう、好きになってもらう、信頼してもらう、申し込んでもらう、の4つが矢印でつながり、円をえがいて循環する図。中央に、ここを自動化できます"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#86868B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><g font-family="Noto Sans JP, sans-serif"><path d="M403.0,128.6 A200,200 0 0 1 471.4,197.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M471.4,403.0 A200,200 0 0 1 403.0,471.4" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M197.0,471.4 A200,200 0 0 1 128.6,403.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M128.6,197.0 A200,200 0 0 1 197.0,128.6" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><circle cx="300.0" cy="100.0" r="82" fill="#F5F5F7"/><text x="300.0" y="76.0" font-size="15" fill="#6E6E73" text-anchor="middle">SNS</text><text x="300.0" y="106.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">知って</text><text x="300.0" y="134.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">もらう</text><circle cx="500.0" cy="300.0" r="82" fill="#F5F5F7"/><text x="500.0" y="276.0" font-size="15" fill="#6E6E73" text-anchor="middle">LINE</text><text x="500.0" y="306.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">好きに</text><text x="500.0" y="334.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">なってもらう</text><circle cx="300.0" cy="500.0" r="82" fill="#F5F5F7"/><text x="300.0" y="476.0" font-size="15" fill="#6E6E73" text-anchor="middle">特典・セミナー</text><text x="300.0" y="506.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">信頼して</text><text x="300.0" y="534.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">もらう</text><circle cx="100.0" cy="300.0" r="82" fill="#0071E3"/><text x="100.0" y="276.0" font-size="15" fill="#D6E8FC" text-anchor="middle">個別相談・申込</text><text x="100.0" y="306.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">申し込んで</text><text x="100.0" y="334.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">もらう</text><text x="300" y="293" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">ここを、</text><text x="300" y="323" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">自動化できます</text></g></svg>
+        <p class="note">つなぎ目ごとに、どこで人が止まっているかを数字で確かめ、手直ししていきます。</p>
+        <p style="margin:20px 0 0;font-size:17px"><a href="funnel.html">ファネルについて詳しく見る ›</a></p>
       </div>
     </div>
   </section>
@@ -157,37 +176,40 @@
   <section id="flow" class="section-gap">
     <div class="wrap grid2" style="padding:0">
       <div class="tile svc">
-        <p class="kicker">集める</p>
-        <h2>広告の入稿</h2>
-        <p class="body">Meta広告・Google広告のキャンペーンから広告まで。画像・動画も制作します。</p>
+        <p class="kicker">設計する</p>
+        <h2>ファネルの設計図</h2>
+        <p class="body">誰が、どの順番で進むのかを先に描きます。配信やタグの土台になる一枚です。</p>
       </div>
       <div class="tile svc">
-        <p class="kicker">測る</p>
-        <h2>計測の設計</h2>
-        <p class="body">GTMでGA4・Metaピクセルを設置し、成果のタグを発火テストまで確認します。</p>
+        <p class="kicker">自動で回す</p>
+        <h2>UTAGEの構築</h2>
+        <p class="body">LP、配信、決済、会員サイトをひとつにまとめ、毎月自動で回る形にします。</p>
       </div>
-      <div class="tile svc">
-        <p class="kicker">育てる</p>
-        <h2>LINE・UTAGEの構築</h2>
-        <p class="body">LINE公式アカウント・Lステップ・エルメ・UTAGEで、配信・予約・リマインドを自動に。</p>
+      <div class="tile svc wide2">
+        <div class="wide-txt">
+          <p class="kicker">つなぐ</p>
+          <h2><span class="nb">LINE・</span><span class="nb">Lステップ・エルメ</span></h2>
+          <p class="body">ステップ配信、セグメント配信、タグ、スコアリング、リッチメニューまで。現状の分析から始めて、一枚の設計図にまとめてから組み立てます。</p>
+          <p class="lead2">あなただけの設計図を<br>作りましょう。</p>
+        </div>
+        <div class="bp-shot"><img src="line-blueprint.jpg" alt="Lステップ設計図の例。現状分析、導線設計、シナリオ配信、リッチメニュー、タグ・スコアリングを枝分かれで整理したマップ（細部はぼかしています）" loading="lazy"></div>
       </div>
-      <div class="tile dark svc">
-        <p class="kicker">改善する</p>
-        <h2>月次レポート</h2>
-        <p class="body">広告とLINEの数字をまとめ、来月の改善アクションまでお伝えします。</p>
+      <div class="tile dark svc wide1">
+        <h2>アフターフォロー</h2>
+        <p class="body">毎月の数字をレポートにまとめてご報告します。そのうえで、導線の改善や、もっと多くの方に知ってもらうための認知拡大もお手伝いします。</p>
       </div>
     </div>
+    <p style="margin:20px 0 0;text-align:center;font-size:14px;color:var(--muted)">Meta広告・Google広告の運用サポートもご相談いただけます。</p>
   </section>
 
   <section id="works" class="works">
     <div class="wrap" style="padding:0">
       <h2 class="sec-title">制作サンプル</h2>
-      <p class="sec-sub">架空の店舗・講座を想定して作成したサンプルです。実在の店舗・お客様の事例ではありません。</p>
       <div class="grid2">
         <article class="tile work">
           <div class="txt">
-            <p class="tag">LINE公式・Lステップ・エルメ</p>
-            <h3>まつ毛サロンのリピート導線</h3>
+            <p class="tag">LINE公式アカウント・Lステップ・エルメ</p>
+            <h3><span class="nb">まつ毛サロンの</span><span class="nb">リピート導線</span></h3>
             <p class="body">来店時の登録からポイント、次回予約、ホームケア商品の案内までを一本に。</p>
           </div>
           <div class="shot"><img src="richmenu-salon.jpg" alt="サロン向けリッチメニュー（症例・メニュー料金・予約の3つの入口）" loading="lazy"></div>
@@ -195,7 +217,7 @@
         <article class="tile work">
           <div class="txt">
             <p class="tag">UTAGE・ウェビナー導線</p>
-            <h3>個別相談につなぐ導線</h3>
+            <h3><span class="nb">個別相談に</span><span class="nb">つなぐ導線</span></h3>
             <p class="body">リッチメニューから無料動画、個別相談の予約、予約完了までを一本の流れで設計。</p>
           </div>
           <div class="shot"><img src="richmenu-funnel.jpg" alt="個別相談獲得のためのリッチメニューとUTAGE導線" loading="lazy"></div>
@@ -203,33 +225,32 @@
         <article class="tile work">
           <div class="txt">
             <p class="tag">Lステップ・エルメ・デザイン</p>
-            <h3>タブ切り替えのリッチメニュー</h3>
-            <p class="body">通常メニューと会員限定メニューを切り替えて、入口を出し分けます。</p>
+            <h3><span class="nb">タブ切り替えの</span><span class="nb">リッチメニュー</span></h3>
+            <p class="body">上のタブを押すと、メニューが切り替わります。項目が多いお店でも、すっきり見せられます。</p>
           </div>
           <div class="shot"><img src="richmenu-tab.jpg" alt="タブ切り替え式リッチメニュー" loading="lazy"></div>
         </article>
         <article class="tile work">
           <div class="txt">
             <p class="tag">UTAGE・LPデザイン</p>
-            <h3>アートメイクサロンのLP</h3>
+            <h3><span class="nb">アートメイクサロンの</span><span class="nb">LP</span></h3>
             <p class="body">導線の入口となるページを、ブランドの雰囲気に合わせて制作。枠の中をスクロールすると全体が見られます。</p>
           </div>
           <div class="shot scroll"><img src="artmake-lp.jpg" alt="アートメイクサロンのLP（UTAGEで制作）" loading="lazy"></div>
         </article>
+        <article class="tile work wide">
+          <div class="carousel-wrap">
+            <div class="carousel" id="car">
+              <img src="insta-1.jpg" alt="投稿1枚目。ファネル、整っていますか？という問いかけと、認知・好意・信頼・購入の4段のファネル図" loading="lazy">
+              <img src="insta-2.jpg" alt="投稿2枚目。LINE登録から特典、ウェビナー、個別相談、ご成約までの導線を自動化する図" loading="lazy">
+              <img src="insta-3.jpg" alt="投稿3枚目。LP、配信、決済、会員サイト、顧客リストをUTAGEひとつにまとめる図" loading="lazy">
+            </div>
+            <button class="car-btn prev" type="button" aria-label="前の画像">‹</button>
+            <button class="car-btn next" type="button" aria-label="次の画像">›</button>
+            <div class="dots" id="dots"></div>
+          </div>
+        </article>
       </div>
-
-      <article class="tile dark measure">
-        <div class="left">
-          <p class="tag">GTM・GA4・Metaピクセル</p>
-          <h3>このサイト自体が、計測の実例です。</h3>
-          <p class="body">お問い合わせのクリックをGA4とMetaに成果として送り、発火テストまで確認しています。</p>
-        </div>
-        <div class="right">
-          <div>クリック 1回</div>
-          <div>→ GA4　contact_click ✓</div>
-          <div>→ Meta　Lead ✓</div>
-        </div>
-      </article>
     </div>
   </section>
 
@@ -241,7 +262,7 @@
       </div>
       <div>
         <p class="num">1窓口</p>
-        <p class="body">広告、計測、LINE・UTAGE、デザインまで。業者を分ける手間がかかりません。</p>
+        <p class="body">設計図づくりから、LINE・UTAGEの構築、デザインまで。業者を分ける手間がかかりません。</p>
       </div>
       <div>
         <p class="num">JP / EN</p>
@@ -253,18 +274,34 @@
   <section id="contact" class="section-gap">
     <div class="wrap" style="padding:0">
       <div class="tile cta">
-        <h2><span class="nb">まずは、</span><span class="nb">無料で相談。</span></h2>
-        <p class="body">何から手をつければいいか分からない段階でも大丈夫です。今の状況をうかがい、効果の出やすい一歩をご提案します。</p>
+        <h2><span class="nb">まずは、</span><span class="nb">無料の戦略会議へ。</span></h2>
+        <p class="body">いまのSNSやLINEの様子をうかがいながら、お客さまがご成約まで進む道すじを一緒に考える時間です。何から手をつければいいか分からない段階でも大丈夫です。</p>
         <div class="actions" style="margin-top:0">
-          <a class="btn" href="https://www.lancers.jp/profile/naoworks70" target="_blank" rel="noopener">ランサーズで相談する</a>
+          <a class="btn" href="https://www.lancers.jp/profile/naoworks70" target="_blank" rel="noopener">ランサーズから参加する</a>
           <a class="link" href="https://coconala.com/users/5963271" target="_blank" rel="noopener">ココナラ ›</a>
           <a class="link" href="https://crowdworks.jp/public/employees/7141712" target="_blank" rel="noopener">クラウドワークス ›</a>
         </div>
+        <p style="margin:20px 0 0;font-size:13px;color:var(--muted)">各サービスのページに進みます。ボタンを押しただけでは、申し込みにはなりません。</p>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© nao　集客導線・計測・デザイン</footer>
+<footer>© nao　ファネル・LINE導線の構築</footer>
+<script>
+(function(){
+  var car=document.getElementById('car');if(!car)return;
+  var imgs=car.querySelectorAll('img'),dots=document.getElementById('dots'),cur=0,timer;
+  imgs.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(k+1)+'枚目');b.onclick=function(){go(k);restart()};dots.appendChild(b)});
+  function go(k){cur=(k+imgs.length)%imgs.length;var im=imgs[cur];car.scrollTo({left:im.offsetLeft-(car.clientWidth-im.clientWidth)/2,behavior:'smooth'});mark()}
+  function mark(){dots.querySelectorAll('button').forEach(function(b,k){b.classList.toggle('on',k===cur)})}
+  car.addEventListener('scroll',function(){var c=car.scrollLeft+car.clientWidth/2,best=0,d=1e9;imgs.forEach(function(im,k){var x=Math.abs(im.offsetLeft+im.clientWidth/2-c);if(x<d){d=x;best=k}});cur=best;mark()});
+  function restart(){clearInterval(timer);timer=setInterval(function(){go(cur+1)},4000)}
+  document.querySelector('.car-btn.prev').onclick=function(){go(cur-1);restart()};
+  document.querySelector('.car-btn.next').onclick=function(){go(cur+1);restart()};
+  car.addEventListener('pointerdown',restart);
+  mark();restart();
+})();
+</script>
 </body>
 </html>

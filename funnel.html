@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WBQPMRH6');</script>
+  <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ファネル、整っていますか？｜nao</title>
 <meta name="description" content="SNSで発信しているのに売上が安定しない事業者さまへ。LINE登録から個別相談・成約までの流れを、UTAGEで仕組みにして毎月自動で回します。">
+<link rel="alternate" hreflang="ja" href="https://nao1-halo.github.io/funnel.html">
+<link rel="alternate" hreflang="en" href="https://nao1-halo.github.io/en/funnel.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -89,9 +98,22 @@
     .two,.steps{grid-template-columns:1fr}
     header.site nav a:not(:last-child){display:none}
   }
+  @media (max-width:600px){
+    .table-wrap table,.table-wrap tbody,.table-wrap tr,.table-wrap th,.table-wrap td{display:block;width:auto}
+    .table-wrap table{min-width:0}
+    .table-wrap thead{display:none}
+    .table-wrap tr{padding:14px 0;border-bottom:1px solid var(--line)}
+    .table-wrap tbody th{padding:0 0 6px;border:0}
+    .table-wrap td{padding:4px 0;border:0}
+    .table-wrap td::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub);margin-top:6px}
+  }
 </style>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBQPMRH6"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
 <header class="site">
   <div class="wrap">
@@ -99,7 +121,8 @@
     <nav>
       <a href="https://nao1-halo.github.io/#flow">できること</a>
       <a href="https://nao1-halo.github.io/#works">制作サンプル</a>
-      <a href="#contact">相談する</a>
+      <a href="#contact">戦略会議</a>
+      <a href="en/funnel.html" lang="en">English</a>
     </nav>
   </div>
 </header>
@@ -221,25 +244,26 @@
         </div>
       </div>
 
-      <h3 style="margin-top:56px">UTAGEなら、必要な道具がひとつにまとまります</h3>
+      <h3 style="margin-top:56px">UTAGEは、必要な道具をひとつにまとめられるツールです</h3>
       <figure>
         <img class="fig-img" src="utage-hub.jpg" alt="LP（申込ページ）、LINE・メール配信、決済、会員サイト、顧客リストの5つが、まん中のUTAGEにまとまる図" loading="lazy" style="max-width:600px">
       </figure>
 
+      <h3 style="margin-top:56px">Lステップ・エルメとUTAGE、どちらが合う？</h3>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th></th><th>ツールを別々にそろえる</th><th>UTAGEにまとめる</th></tr>
+            <tr><th></th><th>Lステップ・エルメ</th><th>UTAGE</th></tr>
           </thead>
           <tbody>
-            <tr><th>使う道具</th><td>LINE・メール配信、申込ページ、決済、会員サイト、お客さまの名簿を、それぞれ別に契約してつなぎ合わせる</td><td class="em">ひとつにまとまっている</td></tr>
-            <tr><th>毎月の費用</th><td>契約したサービスの数だけかかる</td><td class="em">月21,670円（税込）</td></tr>
-            <tr><th>申込ページ（LP）づくり</th><td>外注すると、1ページ10万円ほどが目安</td><td class="em">ひな形があるので、費用をおさえて用意できる</td></tr>
-            <tr><th>動かし方</th><td>ツールの間を手作業でつなぐ</td><td class="em">一度つくれば、毎月自動で回る</td></tr>
+            <tr><th>向いている方</th><td data-l="Lステップ・エルメ">LINEでファンを育てて、来店やリピートにつなげたい方（サロン・教室・お店など）</td><td data-l="UTAGE">講座やセミナーを、申し込みから決済・受講までネットで販売したい方</td></tr>
+            <tr><th>得意なこと</th><td data-l="Lステップ・エルメ">LINEの中での配信の出し分け、予約、リッチメニュー、来店ポイント</td><td data-l="UTAGE">LP、LINE・メールの配信、決済、会員サイトを、ひとつで動かすこと</td></tr>
+            <tr><th>合わないかもしれない方</th><td data-l="Lステップ・エルメ">申込ページや決済、会員サイトまで自動にしたい方（ほかのツールとの組み合わせが必要になります）</td><td data-l="UTAGE">まずはLINEだけで小さく始めたい方（機能が多いぶん、使わない部分が出やすくなります）</td></tr>
+            <tr><th>毎月の費用</th><td data-l="Lステップ・エルメ">どちらも無料プランから始められます。有料プランは使う機能や配信数によって変わります</td><td data-l="UTAGE">月21,670円（税込）。LPもひな形からつくれるので、外注費（1ページ10万円ほど）をおさえられます</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">UTAGEの料金は2026年11月時点のものです。LPの外注費は一般的な目安で、内容によって変わります。</p>
+      <p class="note">料金は2026年11月時点のものです。Lステップ・エルメは、LINE公式アカウントの利用料が別にかかる場合があります。LPの外注費は一般的な目安で、内容によって変わります。</p>
     </div>
   </section>
 

@@ -10,19 +10,19 @@
   <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>nao | Japanese Bilingual Marketer</title>
-<meta name="description" content="I help overseas brands reach customers in Japan: Meta and Google ad setup, GTM and GA4 tracking, and LINE and UTAGE funnels, with monthly reports that show where customers drop off and what to fix next.">
+<title>nao | Funnels &amp; LINE for Japan</title>
+<meta name="description" content="Funnel blueprints, LINE Official Account, L-Step, Lme and UTAGE setup, and design for brands reaching customers in Japan. I build the path from LINE sign-up to sale.">
 <link rel="alternate" hreflang="ja" href="https://nao1-halo.github.io/">
 <link rel="alternate" hreflang="en" href="https://nao1-halo.github.io/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#1F1F21;--sub:#3A3A3D;--muted:#6E6E73;--tile:#F5F5F7;--line:#ECECEE;--blue:#1A5FB4;--blue-dark:#124A8F;--dark:#1F1F21;--dark2:#2C2C2F}
+  :root{--ink:#1D1D1F;--sub:#1D1D1F;--muted:#6E6E73;--tile:#F5F5F7;--line:#D2D2D7;--blue:#0071E3;--blue-dark:#0077ED;--link:#0066CC;--dark:#000000;--dark2:#1D1D1F}
   *{box-sizing:border-box}
-  body{margin:0;font-family:'Inter','Noto Sans JP',sans-serif;color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
-  a{color:var(--blue);text-decoration:none}
-  a:hover{color:var(--blue-dark)}
+  body{margin:0;font-family:'Noto Sans JP',sans-serif;color:var(--ink);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:var(--link);text-decoration:none}
+  a:hover{text-decoration:underline}
   img{max-width:100%;display:block}
   .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
   .narrow{max-width:1040px;margin:0 auto;padding:0 32px}
@@ -56,7 +56,8 @@
   .step small{display:block;font-size:13px;color:var(--muted)}
   .step b{display:block;margin-top:6px;font-size:22px}
   .step.dark{background:var(--dark);color:#fff}
-  .step.dark small{color:#B9B9BE}
+  .step.dark small{color:#A1A1A6}
+  .cycle{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
   .flowbox .note{margin:40px auto 0;font-size:17px;max-width:32em}
 
   .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:24px}
@@ -64,11 +65,20 @@
   .svc .kicker{margin:0;font-size:15px;font-weight:500;color:var(--muted)}
   .svc h2{margin:8px 0 12px;font-size:clamp(28px,4vw,36px);font-weight:900;line-height:1.3}
   .svc p.body{margin:0 auto;font-size:16px;color:var(--sub);max-width:24em}
-  .svc.dark .kicker{color:#B9B9BE}
-  .svc.dark p.body{color:#D9D9DE}
+  .svc.dark .kicker{color:#A1A1A6}
+  .svc.dark p.body{color:#F5F5F7}
 
+  .svc.wide1{grid-column:1/-1;background:#14284B}
+  .svc.wide1 p.body{color:#DCE4F2}
+  .svc.wide1 p.body{max-width:30em}
+  .svc.wide2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;text-align:left;padding:56px}
+  .svc.wide2 p.body{margin:0;max-width:none}
+  .lead2{margin:24px 0 0;font-size:clamp(22px,3vw,28px);font-weight:900;line-height:1.4}
+  .bp-shot{background:#fff;border-radius:18px;padding:12px;height:440px;overflow-y:auto}
+  .bp-shot img{width:100%;height:auto;border-radius:10px}
+  @media (max-width:800px){.svc.wide2{grid-template-columns:1fr;padding:48px 24px;text-align:center}}
   .works{padding:96px 24px 24px}
-  .sec-title{margin:0 0 8px;text-align:center;font-size:clamp(34px,5vw,48px);font-weight:900}
+  .sec-title{margin:0 0 40px;text-align:center;font-size:clamp(34px,5vw,48px);font-weight:900}
   .sec-sub{margin:0 0 48px;text-align:center;font-size:15px;color:var(--muted)}
   .work{overflow:hidden;text-align:center;display:flex;flex-direction:column}
   .work .txt{padding:48px 40px 28px}
@@ -101,8 +111,10 @@
   footer{max-width:1040px;margin:0 auto;padding:24px 32px 40px;font-size:12px;color:var(--muted)}
 
   @media (max-width:600px){
+    .cta h2{font-size:28px}
     .hero{padding:72px 24px 56px}
-    .flowbox,.svc,.measure,.cta{padding-left:24px;padding-right:24px}
+    .flowbox{padding-left:8px;padding-right:8px}
+    .svc,.measure,.cta{padding-left:24px;padding-right:24px}
     .work .txt{padding:40px 24px 24px}
     .work .shot{margin:auto 24px 0}
     .nav{padding:12px 20px}
@@ -120,10 +132,10 @@
   <div class="nav">
     <a class="logo" href="#">nao</a>
     <nav>
-      <a href="#services">Services</a>
-      <a href="#works">Work</a>
-      <a href="#why">Why me</a>
-      <a href="#contact">Contact</a>
+      <a href="#flow">Services</a>
+      <a href="#works">Sample work</a>
+      <a href="#reason">Why me</a>
+      <a href="#contact">Strategy call</a>
       <a href="../" lang="ja">日本語</a>
     </nav>
   </div>
@@ -131,54 +143,54 @@
 
 <main>
   <section class="hero">
-    <p class="eyebrow">Japanese Bilingual Marketer</p>
-    <h1><span class="nb">From ad to booking,</span> <span class="nb">in Japan.</span></h1>
-    <p class="lead">One funnel. Every step measured.</p>
-    <p class="desc">I help overseas brands reach customers in Japan, from Meta and Google ad setup and GTM and GA4 tracking to LINE, the messaging app people in Japan use every day. I show where customers drop off, and what to fix next.</p>
+    <p class="eyebrow">For brands reaching customers in Japan</p>
+    <h1><span class="nb">From LINE sign-up</span> <span class="nb">to sale.</span></h1>
+    <p class="lead"><span class="nb">A clear path for your customers,</span> <span class="nb">built to run on its own.</span></p>
+    <p class="desc">Funnel blueprints, LINE Official Account, L-Step, Lme and UTAGE setup, and design. LINE is the messaging app people in Japan use every day. I build the path that takes people from adding you on LINE all the way to buying.</p>
     <div class="actions">
-      <a class="btn" href="#contact">Book a free call</a>
-      <a class="link" href="#works">See my work ›</a>
+      <a class="btn" href="#contact">Book a free strategy call</a>
+      <a class="link" href="#works">See sample work ›</a>
     </div>
   </section>
 
   <section class="section-gap">
     <div class="wrap" style="padding:0">
-      <div class="tile flowbox">
-        <p class="label">How customers in Japan find you and book</p>
-        <div class="steps">
-          <div class="step"><small>Ads</small><b>Get found</b></div>
-          <div class="step"><small>Website</small><b>Get known</b></div>
-          <div class="step"><small>LINE</small><b>Stay connected</b></div>
-          <div class="step dark"><small>Booking / purchase</small><b>Get chosen</b></div>
-        </div>
-        <p class="note">I place tracking at every step, so you can see at a glance where people drop off.</p>
+      <div class="flowbox">
+        <p class="label">From social media to sale</p>
+        <svg class="cycle" viewBox="14 14 572 572" role="img" aria-label="Four steps in a circle connected by arrows: get known, get liked, earn trust, win the sale. In the center: this system runs on its own."><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#86868B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><g font-family="Noto Sans JP, sans-serif"><path d="M403.0,128.6 A200,200 0 0 1 471.4,197.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M471.4,403.0 A200,200 0 0 1 403.0,471.4" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M197.0,471.4 A200,200 0 0 1 128.6,403.0" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><path d="M128.6,197.0 A200,200 0 0 1 197.0,128.6" fill="none" stroke="#86868B" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/><circle cx="300.0" cy="100.0" r="82" fill="#F5F5F7"/><text x="300.0" y="76.0" font-size="15" fill="#6E6E73" text-anchor="middle">Social media</text><text x="300.0" y="106.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">Get</text><text x="300.0" y="134.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">known</text><circle cx="500.0" cy="300.0" r="82" fill="#F5F5F7"/><text x="500.0" y="276.0" font-size="15" fill="#6E6E73" text-anchor="middle">LINE</text><text x="500.0" y="306.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">Get</text><text x="500.0" y="334.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">liked</text><circle cx="300.0" cy="500.0" r="82" fill="#F5F5F7"/><text x="300.0" y="476.0" font-size="15" fill="#6E6E73" text-anchor="middle">Gifts &amp; webinar</text><text x="300.0" y="506.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">Earn</text><text x="300.0" y="534.0" font-size="23" font-weight="700" fill="#1D1D1F" text-anchor="middle">trust</text><circle cx="100.0" cy="300.0" r="82" fill="#0071E3"/><text x="100.0" y="276.0" font-size="15" fill="#D6E8FC" text-anchor="middle">1:1 call &amp; sign-up</text><text x="100.0" y="306.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Win the</text><text x="100.0" y="334.0" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">sale</text><text x="300" y="293" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">This system</text><text x="300" y="323" font-size="20" font-weight="700" fill="#1D1D1F" text-anchor="middle">runs on its own</text></g></svg>
+        <p class="note">At each step, I check in numbers where people stop, and fix it.</p>
+        <p style="margin:20px 0 0;font-size:17px"><a href="../funnel.html">More about funnels (in Japanese) ›</a></p>
       </div>
     </div>
   </section>
 
-  <section id="services" class="section-gap">
+  <section id="flow" class="section-gap">
     <div class="wrap grid2" style="padding:0">
       <div class="tile svc">
-        <p class="kicker">Attract</p>
-        <h2>Ad setup</h2>
-        <p class="body">Meta and Google ads, from campaigns and ad sets to creatives. I also make the images and videos.</p>
+        <p class="kicker">Plan</p>
+        <h2>Funnel blueprint</h2>
+        <p class="body">Before building anything, I map who moves forward and in what order. It becomes the base for every message and tag.</p>
       </div>
       <div class="tile svc">
-        <p class="kicker">Measure</p>
-        <h2>Tracking setup</h2>
-        <p class="body">GTM, GA4 and Meta Pixel. Every conversion tag is checked with a firing test before it goes live.</p>
+        <p class="kicker">Automate</p>
+        <h2>UTAGE setup</h2>
+        <p class="body">Landing pages, messages, payments and member sites in one tool, running every month on their own.</p>
       </div>
-      <div class="tile svc">
-        <p class="kicker">Nurture</p>
-        <h2>LINE &amp; UTAGE</h2>
-        <p class="body">LINE Official Account, L-step, Lme and UTAGE: automated messages, reminders and bookings, written in natural Japanese.</p>
+      <div class="tile svc wide2">
+        <div class="wide-txt">
+          <p class="kicker">Connect</p>
+          <h2><span class="nb">LINE, L-Step</span> <span class="nb">&amp; Lme</span></h2>
+          <p class="body">Step messages, segmented messages, tags, scoring and rich menus. I start from where you are now and turn it into one blueprint before I build.</p>
+          <p class="lead2">Let’s draw a blueprint<br>made just for you.</p>
+        </div>
+        <div class="bp-shot"><img src="../line-blueprint.jpg" alt="Example L-Step blueprint mapping current analysis, funnel design, step messages, rich menu, and tags and scoring as a branching map (details blurred)" loading="lazy"></div>
       </div>
-      <div class="tile dark svc">
-        <p class="kicker">Improve</p>
-        <h2>Monthly report</h2>
-        <p class="body">Your ad and LINE numbers in one report, in English, with a clear plan for next month.</p>
+      <div class="tile dark svc wide1">
+        <h2>After-care</h2>
+        <p class="body">Every month I report your numbers in English. Then I help you improve the funnel and reach more people in Japan.</p>
       </div>
     </div>
+    <p style="margin:20px 0 0;text-align:center;font-size:14px;color:var(--muted)">I can also support Meta and Google ad campaigns.</p>
   </section>
 
   <section class="section-gap">
@@ -202,11 +214,10 @@
   <section id="works" class="works">
     <div class="wrap" style="padding:0">
       <h2 class="sec-title">Sample work</h2>
-      <p class="sec-sub">Samples made for fictional shops and courses. They are not real client cases.</p>
       <div class="grid2">
         <article class="tile work">
           <div class="txt">
-            <p class="tag">LINE Official Account · L-step · Lme</p>
+            <p class="tag">LINE Official Account · L-Step · Lme</p>
             <h3>Repeat-visit funnel for a lash salon</h3>
             <p class="body">From sign-up at the counter to points, the next booking and home-care product tips, all in one flow.</p>
           </div>
@@ -222,9 +233,9 @@
         </article>
         <article class="tile work">
           <div class="txt">
-            <p class="tag">L-step · Lme · Design</p>
+            <p class="tag">L-Step · Lme · Design</p>
             <h3>Tabbed rich menu</h3>
-            <p class="body">Switch between a regular menu and a members-only menu to show each customer the right entry.</p>
+            <p class="body">Tap a tab at the top to switch menus. Even shops with many items stay easy to browse.</p>
           </div>
           <div class="shot"><img src="../richmenu-tab.jpg" alt="Tabbed LINE rich menu with a members-only tab" loading="lazy"></div>
         </article>
@@ -237,23 +248,10 @@
           <div class="shot scroll"><img src="../artmake-lp.jpg" alt="Landing page for a permanent makeup salon, made in UTAGE" loading="lazy"></div>
         </article>
       </div>
-
-      <article class="tile dark measure">
-        <div class="left">
-          <p class="tag">GTM · GA4 · Meta Pixel</p>
-          <h3>This site is my tracking example.</h3>
-          <p class="body">Each click on a contact link is sent to GA4 and Meta as a conversion, verified with firing tests.</p>
-        </div>
-        <div class="right">
-          <div>1 click</div>
-          <div>→ GA4　contact_click ✓</div>
-          <div>→ Meta　Lead ✓</div>
-        </div>
-      </article>
     </div>
   </section>
 
-  <section id="why" class="reasons">
+  <section id="reason" class="reasons">
     <div class="grid3">
       <div>
         <p class="num">+20%</p>
@@ -265,7 +263,7 @@
       </div>
       <div>
         <p class="num">1 contact</p>
-        <p class="body">Ads, tracking, LINE, UTAGE and design, all handled by one person. No need to brief several vendors.</p>
+        <p class="body">From the blueprint to LINE, UTAGE and design, all handled by one person. No need to brief several vendors.</p>
       </div>
     </div>
   </section>
@@ -273,16 +271,17 @@
   <section id="contact" class="section-gap">
     <div class="wrap" style="padding:0">
       <div class="tile cta">
-        <h2>Let's talk.</h2>
-        <p class="body">Entering Japan, or already here and want better results? Tell me where you are now, and I'll suggest the first step with the biggest impact.</p>
+        <h2><span class="nb">Start with a free</span> <span class="nb">strategy call.</span></h2>
+        <p class="body">We’ll look at your social media and LINE together and map the path to a sale. It’s fine if you don’t know where to start yet.</p>
         <div class="actions" style="margin-top:0">
-          <a class="btn" href="https://www.upwork.com/freelancers/~01af2c5c00187dfa73" target="_blank" rel="noopener">Contact me on Upwork</a>
+          <a class="btn" href="https://www.upwork.com/freelancers/~01af2c5c00187dfa73" target="_blank" rel="noopener">Book on Upwork</a>
         </div>
+        <p style="margin:20px 0 0;font-size:13px;color:var(--muted)">Opens my Upwork profile.</p>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© nao　Japanese Bilingual Marketer</footer>
+<footer>© nao　Funnels &amp; LINE for Japan</footer>
 </body>
 </html>

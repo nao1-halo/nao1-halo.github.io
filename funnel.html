@@ -7,7 +7,7 @@
 <meta name="description" content="SNSで発信しているのに売上が安定しない事業者さまへ。LINE登録から個別相談・成約までの流れを、UTAGEで仕組みにして毎月自動で回します。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#111;
@@ -65,6 +65,14 @@
   .card{border:1px solid var(--line);border-radius:16px;padding:24px}
   .card p{margin:0;color:var(--sub);font-size:15px}
   /* scene */
+  .bubble{position:relative;background:#fff;border:2px solid var(--ink);border-radius:28px;padding:28px 32px;font-family:'Klee One',cursive;font-weight:600;font-size:17px;line-height:1.95}
+  .bubble::before,.bubble::after{content:"";position:absolute;top:50%;width:0;height:0;border-style:solid}
+  .bubble::before{right:-22px;margin-top:-12px;border-width:12px 0 12px 22px;border-color:transparent transparent transparent var(--ink)}
+  .bubble::after{right:-18px;margin-top:-10px;border-width:10px 0 10px 19px;border-color:transparent transparent transparent #fff}
+  @media (max-width:720px){.bubble::before,.bubble::after{top:auto;right:auto;left:50%;margin-top:0}
+    .bubble::before{bottom:-22px;margin-left:-12px;border-width:22px 12px 0 12px;border-color:var(--ink) transparent transparent transparent}
+    .bubble::after{bottom:-18px;margin-left:-10px;border-width:19px 10px 0 10px;border-color:#fff transparent transparent transparent}
+    .with-illust{gap:32px}}
   .scene{background:var(--soft);border-radius:16px;padding:28px}
   .scene ol{list-style:none;counter-reset:s}
   .scene li{counter-increment:s;padding:10px 0 10px 44px;position:relative}
@@ -134,7 +142,7 @@
       </ul>
       <p class="after-check">ひとつでも当てはまったら、投稿を増やすより先に、投稿のあとの道すじを見直してみませんか。</p>
       <div class="with-illust" style="margin-top:28px">
-        <div class="scene">
+        <div class="bubble">
         <p style="margin:0">道すじがないまま、投稿でセールスを続けていると…ちょっと困ったことが起きるかもしれません。気になってはいるけれど今じゃないかな、という人が、そっと離れていってしまうんです。反応してくれる人が減ると、アカウントの勢いも落ちて、せっかくのリールや投稿が届く範囲まで小さくなってしまうことも…。</p>
       </div>
         <img class="illust" src="worry.jpg" alt="あごに手を当てて考えこむ女性のイラスト。頭の上で線がからまっている" loading="lazy">
